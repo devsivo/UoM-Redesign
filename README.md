@@ -2,7 +2,7 @@
 
 A modern, responsive redesign concept for the official website of the **University of Moratuwa**.
 
-Visit the live site: [https://sivodayan.github.io/UoM-Redesign/](https://sivodayan.github.io/UoM-Redesign/)
+Visit the live site: https://devsivo.github.io/UoM-Redesign/
 
 ---
 
